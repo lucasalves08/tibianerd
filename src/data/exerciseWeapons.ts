@@ -30,7 +30,7 @@ const fist = { skill: 'Fist', pointsConstant: 50, offset: 10, pointsPerCharge: 7
 const distance = { skill: 'Distance', pointsConstant: 30, offset: 10, pointsPerCharge: 4.32 };
 const shielding = { skill: 'Shielding', pointsConstant: 100, offset: 10, pointsPerCharge: 14.4 };
 
-// Values reviewed by hand. See specs/001-exercise-calculator/research.md.
+// Values reviewed by hand. See spec/SPEC-001-exercise-calculator.md, Decisions.
 export const tibiaGlobal: ServerData = {
   name: 'Tibia Global',
   reviewedAt: '2026-11-04',
